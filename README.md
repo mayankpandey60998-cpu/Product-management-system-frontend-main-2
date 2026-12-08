@@ -1,5 +1,4 @@
 # React + Vite
-Live Demo
 
 Live Demo
 
